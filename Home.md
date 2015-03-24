@@ -1,3 +1,1 @@
 # mindabout wiki
-
-* coding conventions
