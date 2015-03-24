@@ -4,5 +4,5 @@ coding convention from felixge: [https://github.com/felixge/node-style-guide](ht
 
 ## extensions/variations
 
-* write key's in maps as string like `'name'`, not `name`
+* write key's in maps as string like `'name': 'foo'`, not `name: foo`
 
