@@ -1,12 +1,12 @@
-#### basis
+### basis
 
 coding convention from felixge: [https://github.com/felixge/node-style-guide](https://github.com/felixge/node-style-guide)
 
-#### extensions/variations
+### extensions/variations
 
 * write key's in maps as string like `'name': 'foo'`, not `name: 'foo'`
 
-#### identification numbers
+### identification numbers
 
 * Id's exist out of 3 or 4 letters
 * The last two letters are "id" lower case
@@ -14,6 +14,6 @@ coding convention from felixge: [https://github.com/felixge/node-style-guide](ht
 
 Here you find a [currently used id's](https://github.com/sagacitysite/mindabout/wiki/currently-used-id-s)
 
-#### responses
+### responses
 
 * response variables are called `res`
