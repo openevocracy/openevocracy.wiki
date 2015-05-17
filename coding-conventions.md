@@ -16,4 +16,4 @@ Here you find a [currently used id's](https://github.com/sagacitysite/mindabout/
 
 ### responses
 
-* response variables are called "res"
+* response variables are called `res`
