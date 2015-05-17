@@ -12,4 +12,4 @@ coding convention from felixge: [https://github.com/felixge/node-style-guide](ht
 * The last two letters are "id" lower case
 * The first or the first and second letter identifies the class of objects
 
-Here you find a list of currently used id's
+Here you find a [currently used id's](https://github.com/sagacitysite/mindabout/wiki/currently-used-id-s)
