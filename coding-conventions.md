@@ -1,19 +1,28 @@
-### basis
+### Basis
 
 coding convention from felixge: [https://github.com/felixge/node-style-guide](https://github.com/felixge/node-style-guide)
 
-### extensions/variations
+### Extensions/Variations
 
-* write key's in maps as string like `'name': 'foo'`, not `name: 'foo'`
+* Write key's in maps as string like `'name': 'foo'`, not `name: 'foo'`
+* If an object contains one element only, **skip** white space in beginning and end, like `{'name': 'foo'}`
+* If an object contains multiple elements, **use** white space in beginning and end, like `{ 'name': 'foo', 'color': 'red' }`
 
-### identification numbers
+### Identification Numbers
 
-* Id's exist out of 3 or 4 letters
-* The last two letters are "id" lower case
-* The first or the first and second letter identifies the class of objects
+* Id's are in camel case
+* The last two letters are "Id" and the first part specifies the type
+* Example: `userId`, `topicId`, etc.
 
-Here you find a [currently used id's](https://github.com/sagacitysite/mindabout/wiki/currently-used-id-s)
+### Variables
 
-### responses
+* Variables are in camel case notation, like `userName`
 
-* response variables are called `res`
+### Promises
+
+* Promises variables are in underscore notation, like `topic_promise`
+* If a bluebird function (like `then`, `spread`, etc.) is written in a new line, the dot is in the beginning of that line (and not in the end of the last line) to indicate that this line belongs to a former promise
+
+### Responses
+
+* Response variables are called `res`
