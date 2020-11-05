@@ -9,4 +9,4 @@
 
 ## After release
 
-- [ ] Increase version in `config`
+- [ ] Increase version in `package.json`
