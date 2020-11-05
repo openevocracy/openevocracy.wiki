@@ -1,3 +1,11 @@
+## During release
+
 - [ ] Functional test, especially the consensus stage
 - [ ] Check if MongoDB version in docker compose is still up to date
-- [ ] Create new Github branch for version ()
+- [ ] If full version: Create new Github branch for version; If sub-version: Update version branch to latest commit
+- [ ] Create tag and release on Github
+- [ ] Update version branch on Github to `latest` commit
+
+## After release
+
+- [ ] Increase version in `config`
