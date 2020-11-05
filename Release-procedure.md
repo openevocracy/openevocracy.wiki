@@ -1,0 +1,3 @@
+- [ ] Functional test, especially the consensus stage
+- [ ] Check if MongoDB version in docker compose is still up to date
+- [ ] Create new Github branch for version ()
