@@ -15,3 +15,5 @@ location / {
         proxy_set_header Host $host;
 }
 ```
+
+`proxy_read_timeout` and `proxy_send_timeout` are important for avoiding websocket timeouts (https://www.xspdf.com/resolution/60192460.html)
