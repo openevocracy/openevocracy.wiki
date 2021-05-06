@@ -7,17 +7,17 @@
 ### Modify files
 
 - [ ] Update `README.md`
-- [ ] Update version in `package.json`
-- [ ] Check if MongoDB version in `docker-compose.yml` is still up to date
-- [ ] Possibly update version of openevocracy docker container in `docker-compose.yml`
+- [ ] Check version in `package.json`
+- [ ] Check if MongoDB version in `docker-compose.yml` is still usable / up-to-date
+- [ ] If full version: update version of openevocracy docker container in `docker-compose.yml`
 
 ### Git handle branches/tags
 
-- [ ] If full version: Create new Github branch for version
+- [ ] If full version: create new Github branch for version
 
 ...
 
-- [ ] If sub-version: Update version branch to latest commit (via pull request)
+- [ ] If sub-version: update version branch to latest commit
 
 ```
 git checkout v0.3
@@ -26,7 +26,7 @@ git push
 git checkout dev
 ```
 
-- [ ] Update version branch on Github to `latest` commit (via pull request)
+- [ ] Update `stable` branch on Github to latest commit
 
 ```
 git checkout latest
@@ -34,6 +34,7 @@ git merge dev
 git push
 git checkout dev
 ```
+
 - [ ] Create tag and release on Github
 
 ## After release
