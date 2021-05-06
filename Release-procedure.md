@@ -11,7 +11,7 @@
 - [ ] Check if MongoDB version in `docker-compose.yml` is still up to date
 - [ ] Possibly update version of openevocracy docker container in `docker-compose.yml`
 
-### Handle branches/tags
+### Git handle branches/tags
 
 - [ ] If full version: Create new Github branch for version
 
