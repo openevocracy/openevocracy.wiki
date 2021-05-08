@@ -29,7 +29,7 @@ git checkout dev
 - [ ] Update `stable` branch on Github to latest commit
 
 ```
-git checkout latest
+git checkout stable
 git merge dev
 git push
 git checkout dev
